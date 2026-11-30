@@ -77,3 +77,37 @@ events:
       interval:
         weeks: 4
       until: 2026-08-20 # required
+  - summary: "SCS Community Meeting"
+    begin: 2027-01-22 11:05:00
+    uid: scs-community-meeting-2027@docs.scs.community
+    duration:
+      minutes: 50
+    description: |
+      The monthly meeting for the broader SCS community. Everyone is welcome - bring your questions, stories, ideas!
+      Minutes: https://github.com/SovereignCloudStack/minutes/tree/main/community-meeting
+      HedgeDoc: https://input.scs.community/community-meeting?both
+      Presentation: https://input.scs.community/p/community-meeting#/
+      Matrix room: https://matrix.to/#/#scs-general:matrix.org
+      Jitsi server on https://conf.scs.koeln:8443/SCS-Tech
+      Dial-In: +49-221-292772-611
+      Coordinator: The SCS Project Board - <project-board[at]lists.scs.community>
+    location: "https://conf.scs.koeln:8443/SCS-Tech"
+    repeat:
+      interval:
+        weeks: 4
+      until: 2027-12-17 # required
+  - summary: "Lean SCS Operator Coffee"
+    begin: 2027-02-04 10:05:00
+    uid: scs-lean-coffee-2027@docs.scs.community
+    duration:
+      minutes: 50
+    description: |
+      This format offers a place where SCS operators can meet and discuss operating SCS with the various topics around that.
+      Jitsi server on https://conf.scs.koeln:8443/SCS-Tech
+      Dial-In: +49-221-292772-611
+      Coordinator: Jan Klare <klare@osism.de>
+    location: "https://conf.scs.koeln:8443/SCS-Tech"
+    repeat:
+      interval:
+        weeks: 4
+      until: 2027-12-17 # required

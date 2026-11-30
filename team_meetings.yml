@@ -55,3 +55,24 @@ events:
         - 2026-07-27 14:05:00 # Too many ppl out
       also_on:
         - 2026-06-10 15:05:00 # Replacement
+  - summary: "SCS Project Board"
+    begin: 2027-01-11 14:05:00
+    uid: scs-project-board-2027@docs.scs.community
+    duration:
+      minutes: 50
+    description: |
+      The SCS Project Board as described in SCS-0005. The SCS Project Board governs the SCS Open Source Project.
+
+      Minutes: https://github.com/SovereignCloudStack/minutes/tree/main/project-board
+      HedgeDoc: https://input.scs.community/scs-project-board
+      Jitsi server on https://conf.scs.koeln:8443/SCS-Tech
+      Dial-In: +49-221-292772-611
+      Coordinator: The SCS Project Board
+    location: "https://conf.scs.koeln:8443/SCS-Tech"
+    repeat:
+      interval:
+        weeks: 1
+      until: 2027-12-17
+      except_on:
+        - 2027-03-29 14:05:00  # Easter Monday
+        - 2027-05-17 14:05:00  # Whit Monday
